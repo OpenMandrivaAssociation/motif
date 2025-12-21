@@ -18,6 +18,11 @@ Source0: http://sourceforge.net/projects/motif/files/motif-%{version}.tar.gz
 Source1: xmbind
 URL: https://motif.ics.com/
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	byacc
 BuildRequires:	flex-devel
 BuildRequires:	libxt-devel
