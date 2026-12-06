@@ -89,14 +89,14 @@ static libraries and header files necessary to build Motif applications.
 
 %prep
 %setup -q -n %{name}-%{version}
-%patch0 -p1 -b .no_demos
-%patch1 -p1 -b .uil_lib
-%patch2 -p0 -b .rgbtxt
-%patch3 -p1 -b .mwmrc_dir
-%patch4 -p1 -b .bindings
-%patch5 -p0 -b .no_X11R6
-%patch6 -p1 -b .str-fmt
-%patch8 -p1
+%patch 0 -p1 -b .no_demos
+%patch 1 -p1 -b .uil_lib
+%patch 2 -p0 -b .rgbtxt
+%patch 3 -p1 -b .mwmrc_dir
+%patch 4 -p1 -b .bindings
+%patch 5 -p0 -b .no_X11R6
+%patch 6 -p1 -b .str-fmt
+%patch 8 -p1
 
 for i in doc/man/man3/{XmColumn,XmDataField}.3; do
 	iconv -f windows-1252 -t utf-8 < "$i" > "${i}_"
